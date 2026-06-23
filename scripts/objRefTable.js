@@ -1,0 +1,72 @@
+const C3 = self.C3;
+self.C3_GetObjectRefTable = function () {
+	return [
+		C3.Plugins.Sprite,
+		C3.Plugins.Arr,
+		C3.Plugins.Text,
+		C3.Plugins.Mouse,
+		C3.Plugins.Audio,
+		C3.Plugins.System.Cnds.OnLayoutStart,
+		C3.Plugins.Arr.Acts.SetX,
+		C3.Plugins.Arr.Acts.Shuffle,
+		C3.Plugins.System.Cnds.CompareBoolVar,
+		C3.Plugins.Sprite.Acts.SetPos,
+		C3.Plugins.Text.Acts.SetPos,
+		C3.Plugins.Audio.Acts.Play,
+		C3.Plugins.System.Acts.SetBoolVar,
+		C3.Plugins.System.Acts.SetVar,
+		C3.Plugins.Arr.Exps.At,
+		C3.Plugins.System.Cnds.Compare,
+		C3.Plugins.Arr.Exps.Width,
+		C3.Plugins.System.Cnds.CompareVar,
+		C3.Plugins.Text.Acts.SetText,
+		C3.Plugins.Mouse.Cnds.OnObjectClicked,
+		C3.Plugins.Arr.Acts.Delete,
+		C3.Plugins.System.Acts.Wait
+	];
+};
+self.C3_JsPropNameTable = [
+	{background: 0},
+	{A: 0},
+	{B: 0},
+	{C: 0},
+	{Array: 0},
+	{Sprite: 0},
+	{question: 0},
+	{Answer_A: 0},
+	{Answer_B: 0},
+	{Answer_C: 0},
+	{know: 0},
+	{black: 0},
+	{Mouse: 0},
+	{TIP_C: 0},
+	{TIP_W: 0},
+	{ok: 0},
+	{Audio: 0},
+	{end: 0},
+	{CurrentQuestion: 0},
+	{CorrectAnswer: 0},
+	{can_choose: 0},
+	{GameEnd: 0}
+];
+
+self.InstanceType = {
+	background: class extends self.ISpriteInstance {},
+	A: class extends self.ISpriteInstance {},
+	B: class extends self.ISpriteInstance {},
+	C: class extends self.ISpriteInstance {},
+	Array: class extends self.IArrayInstance {},
+	Sprite: class extends self.ISpriteInstance {},
+	question: class extends self.ITextInstance {},
+	Answer_A: class extends self.ITextInstance {},
+	Answer_B: class extends self.ITextInstance {},
+	Answer_C: class extends self.ITextInstance {},
+	know: class extends self.ISpriteInstance {},
+	black: class extends self.ISpriteInstance {},
+	Mouse: class extends self.IInstance {},
+	TIP_C: class extends self.ITextInstance {},
+	TIP_W: class extends self.ITextInstance {},
+	ok: class extends self.ISpriteInstance {},
+	Audio: class extends self.IInstance {},
+	end: class extends self.ITextInstance {}
+}
